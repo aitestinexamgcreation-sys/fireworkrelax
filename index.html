@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Interactive Galaxy Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="galaxyCanvas"></canvas>
+        <div class="controls">
+            <h1>Galaxy Simulation</h1>
+            <div class="control-panel">
+                <button id="addParticles" class="btn">Add Particles</button>
+                <button id="clearParticles" class="btn">Clear All</button>
+                <button id="toggleGravity" class="btn">Toggle Gravity</button>
+            </div>
+            <div class="info-panel">
+                <p>Particles: <span id="particleCount">0</span></p>
+                <p>Click/Touch to add particles</p>
+                <p>Drag to interact with particles</p>
+            </div>
+        </div>
+    </div>
+    <script src="particle.js"></script>
+    <script src="blackhole.js"></script>
+    <script src="simulation.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
